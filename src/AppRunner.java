@@ -36,7 +36,7 @@ public class AppRunner {
         print("В автомате доступны:");
         showProducts(products);
 
-        print("Монет на сумму: " + paymentAcceptor.getAmount());
+        print("Денег на сумму: " + paymentAcceptor.getAmount());
 
         UniversalArray<Product> allowProducts = new UniversalArrayImpl<>();
         allowProducts.addAll(getAllowedProducts().toArray());
@@ -58,11 +58,20 @@ public class AppRunner {
         print(" a - Пополнить баланс");
         showActions(products);
         print(" h - Выйти");
-        String action = fromConsole().substring(0, 1);
+        String input = fromConsole();
+
+        if (input.length() == 0) {
+            print("Вы ничего не ввели. Попробуйте еще раз.");
+            return;
+        }
+
+        String action = input.substring(0, 1);
+
         if ("a".equalsIgnoreCase(action)) {
             paymentAcceptor.acceptPayment();
             return;
         }
+
         try {
             for (int i = 0; i < products.size(); i++) {
                 if (products.get(i).getActionLetter().equals(ActionLetter.valueOf(action.toUpperCase()))) {
