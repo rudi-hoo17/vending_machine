@@ -1,0 +1,49 @@
+Git commands that were used in hw-25.
+
+1. git add src/model/PaymentAcceptor.java src/model/CoinAcceptor.java
+
+2. git commit -m "Implement payment acceptor interface"
+
+3. git push
+
+4. git add src/model/CoinAcceptor.java src/model/CardAcceptor.java
+
+5. git commit -m "Implement coin and card payment methods"
+
+6. git push
+
+7. git add src/AppRunner.java
+
+8. git commit -m "Integrate the payment interface into vending machine"
+
+9. git add src/AppRunner.java
+
+10. git commit -m "Add some changes into payment selection to vending machine"
+
+11. git add src/util/UniversalArrayImpl.java
+
+12. git commit -m "Fix issue with the element deletion in universal array"
+
+13. it add src/AppRunner.java
+
+14. git commit -m "Fix exit action in the vending machine"
+
+15. git push
+
+16. git config --global user.name "rudi-hoo17"
+
+17. git config --global user.email "kalykova1310@gmail.com"
+
+18. git status
+
+19. git diff
+
+20. git branch
+
+21. git switch -c home_work_25
+
+22. git switch master
+
+23. git merge home_work_25
+
+24. git push origin master
