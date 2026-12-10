@@ -67,6 +67,11 @@ public class AppRunner {
 
         String action = input.substring(0, 1);
 
+        if ("h".equalsIgnoreCase(action)) {
+            isExit = true;
+            return;
+        }
+
         if ("a".equalsIgnoreCase(action)) {
             paymentAcceptor.acceptPayment();
             return;
@@ -81,12 +86,8 @@ public class AppRunner {
                 }
             }
         } catch (IllegalArgumentException e) {
-            if ("h".equalsIgnoreCase(action)) {
-                isExit = true;
-            } else {
                 print("Недопустимая буква. Попрбуйте еще раз.");
                 chooseAction(products);
-            }
         }
 
 
